@@ -70,19 +70,23 @@
   --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
   --color-sidebar-border: var(--sidebar-border);
   --color-sidebar-ring: var(--sidebar-ring);
+  --color-gold: var(--gold);
+  --color-hero-foreground: var(--hero-foreground);
+  --font-display: "DM Serif Display", Georgia, serif;
+  --font-sans: "Manrope", "Noto Sans Thai", system-ui, sans-serif;
 }
 
 :root {
   --radius: 0.625rem;
-  --background: oklch(1 0 0);
-  --foreground: oklch(0.129 0.042 264.695);
+  --background: oklch(0.975 0.008 90);
+  --foreground: oklch(0.26 0.006 150);
   --card: oklch(1 0 0);
   --card-foreground: oklch(0.129 0.042 264.695);
   --popover: oklch(1 0 0);
   --popover-foreground: oklch(0.129 0.042 264.695);
-  --primary: oklch(0.208 0.042 265.755);
+  --primary: oklch(0.32 0.05 190);
   --primary-foreground: oklch(0.984 0.003 247.858);
-  --secondary: oklch(0.968 0.007 247.896);
+  --secondary: oklch(0.92 0.018 85);
   --secondary-foreground: oklch(0.208 0.042 265.755);
   --muted: oklch(0.968 0.007 247.896);
   --muted-foreground: oklch(0.554 0.046 257.417);
@@ -106,6 +110,9 @@
   --sidebar-accent-foreground: oklch(0.208 0.042 265.755);
   --sidebar-border: oklch(0.929 0.013 255.508);
   --sidebar-ring: oklch(0.704 0.04 256.788);
+  --gold: oklch(0.73 0.08 80);
+  --hero-foreground: oklch(0.985 0.005 90);
+  --hero-overlay: linear-gradient(180deg, oklch(0.15 0.02 190 / 0.55) 0%, oklch(0.15 0.02 190 / 0.3) 40%, oklch(0.12 0.02 190 / 0.7) 100%);
 }
 
 .dark {
@@ -153,3 +160,11 @@
     color: var(--color-foreground);
   }
 }
+
+@layer base { body { font-family: var(--font-sans); } }
+.hero-slide { opacity: 0; transform: scale(1.06); transition: opacity 1.4s ease-in-out, transform 7s ease-out; }
+.hero-slide.is-active { opacity: 1; transform: scale(1); }
+.hero-overlay { background: var(--hero-overlay); }
+.hero-arrow { position: absolute; top: 50%; z-index: 20; transform: translateY(-50%); display: grid; place-items: center; width: 2.75rem; height: 2.75rem; border-radius: 9999px; color: var(--hero-foreground); border: 1px solid color-mix(in oklab, var(--hero-foreground) 35%, transparent); background: color-mix(in oklab, var(--hero-foreground) 8%, transparent); backdrop-filter: blur(6px); opacity: .7; transition: opacity .3s, background .3s; }
+.hero-arrow:hover { opacity: 1; background: color-mix(in oklab, var(--hero-foreground) 20%, transparent); }
+@media (prefers-reduced-motion: reduce) { .hero-slide { transition: opacity .4s; transform: none !important; } }

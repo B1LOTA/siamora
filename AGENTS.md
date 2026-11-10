@@ -28,3 +28,5 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+- Homepage hero photos live in src/data/homepage-gallery.ts (CDN asset pointers in src/assets/hero); property galleries must use their own separate collections. Why: keeps slideshow configurable and independent.
