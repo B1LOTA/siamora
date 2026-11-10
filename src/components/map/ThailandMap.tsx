@@ -132,7 +132,7 @@ export function ThailandMap(props: Props) {
   }, [props.items, props.selectedProvince, props.selectedDistrict, loaded, styleMode]);
 
   return <div className="relative h-[600px] w-full overflow-hidden bg-secondary lg:h-[720px]">
-    <div ref={container} className="absolute inset-0" aria-label="Interactive map of Thailand with 77 province boundaries and property price markers" />
+    <div ref={container} className="h-full w-full" aria-label="Interactive map of Thailand with 77 province boundaries and property price markers" />
     {!loaded && !error && <div className="absolute inset-0 grid place-items-center bg-secondary"><div className="text-center"><div className="mx-auto h-8 w-8 animate-spin rounded-full border-2 border-gold border-t-transparent" /><p className="mt-3 text-xs font-semibold">Loading Thailand’s 77 provinces…</p></div></div>}
     {error && <div className="absolute inset-0 grid place-items-center bg-secondary p-8 text-center"><div><p className="font-display text-2xl">Interactive map unavailable</p><p className="mt-2 max-w-sm text-xs leading-5 text-muted-foreground">Your browser could not start the map or load its map tiles. The synchronised sample listing panel remains available.</p></div></div>}
     <div className="absolute left-3 top-3 flex gap-2">
