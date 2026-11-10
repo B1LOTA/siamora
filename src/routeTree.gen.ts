@@ -10,33 +10,896 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as AboutRouteImport } from './routes/about'
+import { Route as AgenciesRouteImport } from './routes/agencies'
+import { Route as AgentsRouteImport } from './routes/agents'
+import { Route as BuyRouteImport } from './routes/buy'
+import { Route as ContactRouteImport } from './routes/contact'
+import { Route as DevelopmentsRouteImport } from './routes/developments'
+import { Route as InsightsRouteImport } from './routes/insights'
+import { Route as InvestRouteImport } from './routes/invest'
+import { Route as LocationsRouteImport } from './routes/locations'
+import { Route as LoginRouteImport } from './routes/login'
+import { Route as LuxuryRouteImport } from './routes/luxury'
+import { Route as MapRouteImport } from './routes/map'
+import { Route as RegisterRouteImport } from './routes/register'
+import { Route as RentRouteImport } from './routes/rent'
+import { Route as AdminAgenciesRouteImport } from './routes/admin/agencies'
+import { Route as AdminAgentsRouteImport } from './routes/admin/agents'
+import { Route as AdminApprovalsRouteImport } from './routes/admin/approvals'
+import { Route as AdminContentRouteImport } from './routes/admin/content'
+import { Route as AdminDashboardRouteImport } from './routes/admin/dashboard'
+import { Route as AdminDevelopersRouteImport } from './routes/admin/developers'
+import { Route as AdminEnquiriesRouteImport } from './routes/admin/enquiries'
+import { Route as AdminPropertiesRouteImport } from './routes/admin/properties'
+import { Route as AdminReportsRouteImport } from './routes/admin/reports'
+import { Route as AdminSettingsRouteImport } from './routes/admin/settings'
+import { Route as AdminSubscriptionsRouteImport } from './routes/admin/subscriptions'
+import { Route as AdminUsersRouteImport } from './routes/admin/users'
+import { Route as AgentAddListingRouteImport } from './routes/agent/add-listing'
+import { Route as AgentAnalyticsRouteImport } from './routes/agent/analytics'
+import { Route as AgentAppointmentsRouteImport } from './routes/agent/appointments'
+import { Route as AgentClientsRouteImport } from './routes/agent/clients'
+import { Route as AgentDashboardRouteImport } from './routes/agent/dashboard'
+import { Route as AgentLeadsRouteImport } from './routes/agent/leads'
+import { Route as AgentListingsRouteImport } from './routes/agent/listings'
+import { Route as AgentProfileRouteImport } from './routes/agent/profile'
+import { Route as CustomerAppointmentsRouteImport } from './routes/customer/appointments'
+import { Route as CustomerDashboardRouteImport } from './routes/customer/dashboard'
+import { Route as CustomerEnquiriesRouteImport } from './routes/customer/enquiries'
+import { Route as CustomerNotificationsRouteImport } from './routes/customer/notifications'
+import { Route as CustomerProfileRouteImport } from './routes/customer/profile'
+import { Route as CustomerRecentlyViewedRouteImport } from './routes/customer/recently-viewed'
+import { Route as CustomerSavedRouteImport } from './routes/customer/saved'
+import { Route as CustomerSearchesRouteImport } from './routes/customer/searches'
+import { Route as CustomerSettingsRouteImport } from './routes/customer/settings'
+import { Route as LocationsProvinceRouteImport } from './routes/locations/$province'
+import { Route as OwnerAddPropertyRouteImport } from './routes/owner/add-property'
+import { Route as OwnerAnalyticsRouteImport } from './routes/owner/analytics'
+import { Route as OwnerAppointmentsRouteImport } from './routes/owner/appointments'
+import { Route as OwnerDashboardRouteImport } from './routes/owner/dashboard'
+import { Route as OwnerEnquiriesRouteImport } from './routes/owner/enquiries'
+import { Route as OwnerProfileRouteImport } from './routes/owner/profile'
+import { Route as OwnerPropertiesRouteImport } from './routes/owner/properties'
+import { Route as OwnerSubscriptionRouteImport } from './routes/owner/subscription'
+import { Route as OwnerVerificationRouteImport } from './routes/owner/verification'
+import { Route as PropertyIdRouteImport } from './routes/property/$id'
+import { Route as SuperAdminAdministratorsRouteImport } from './routes/super-admin/administrators'
+import { Route as SuperAdminAuditLogsRouteImport } from './routes/super-admin/audit-logs'
+import { Route as SuperAdminDashboardRouteImport } from './routes/super-admin/dashboard'
+import { Route as SuperAdminFinancialRouteImport } from './routes/super-admin/financial'
+import { Route as SuperAdminIntegrationsRouteImport } from './routes/super-admin/integrations'
+import { Route as SuperAdminPermissionsRouteImport } from './routes/super-admin/permissions'
+import { Route as SuperAdminPlatformRouteImport } from './routes/super-admin/platform'
+import { Route as SuperAdminPropertiesRouteImport } from './routes/super-admin/properties'
+import { Route as SuperAdminSecurityRouteImport } from './routes/super-admin/security'
+import { Route as SuperAdminSubscriptionsRouteImport } from './routes/super-admin/subscriptions'
+import { Route as SuperAdminSystemSettingsRouteImport } from './routes/super-admin/system-settings'
+import { Route as SuperAdminUsersRouteImport } from './routes/super-admin/users'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const AboutRoute = AboutRouteImport.update({
+  id: '/about',
+  path: '/about',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AgenciesRoute = AgenciesRouteImport.update({
+  id: '/agencies',
+  path: '/agencies',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AgentsRoute = AgentsRouteImport.update({
+  id: '/agents',
+  path: '/agents',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const BuyRoute = BuyRouteImport.update({
+  id: '/buy',
+  path: '/buy',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ContactRoute = ContactRouteImport.update({
+  id: '/contact',
+  path: '/contact',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const DevelopmentsRoute = DevelopmentsRouteImport.update({
+  id: '/developments',
+  path: '/developments',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const InsightsRoute = InsightsRouteImport.update({
+  id: '/insights',
+  path: '/insights',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const InvestRoute = InvestRouteImport.update({
+  id: '/invest',
+  path: '/invest',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const LocationsRoute = LocationsRouteImport.update({
+  id: '/locations',
+  path: '/locations',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const LoginRoute = LoginRouteImport.update({
+  id: '/login',
+  path: '/login',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const LuxuryRoute = LuxuryRouteImport.update({
+  id: '/luxury',
+  path: '/luxury',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const MapRoute = MapRouteImport.update({
+  id: '/map',
+  path: '/map',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const RegisterRoute = RegisterRouteImport.update({
+  id: '/register',
+  path: '/register',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const RentRoute = RentRouteImport.update({
+  id: '/rent',
+  path: '/rent',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AdminAgenciesRoute = AdminAgenciesRouteImport.update({
+  id: '/admin/agencies',
+  path: '/admin/agencies',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AdminAgentsRoute = AdminAgentsRouteImport.update({
+  id: '/admin/agents',
+  path: '/admin/agents',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AdminApprovalsRoute = AdminApprovalsRouteImport.update({
+  id: '/admin/approvals',
+  path: '/admin/approvals',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AdminContentRoute = AdminContentRouteImport.update({
+  id: '/admin/content',
+  path: '/admin/content',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AdminDashboardRoute = AdminDashboardRouteImport.update({
+  id: '/admin/dashboard',
+  path: '/admin/dashboard',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AdminDevelopersRoute = AdminDevelopersRouteImport.update({
+  id: '/admin/developers',
+  path: '/admin/developers',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AdminEnquiriesRoute = AdminEnquiriesRouteImport.update({
+  id: '/admin/enquiries',
+  path: '/admin/enquiries',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AdminPropertiesRoute = AdminPropertiesRouteImport.update({
+  id: '/admin/properties',
+  path: '/admin/properties',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AdminReportsRoute = AdminReportsRouteImport.update({
+  id: '/admin/reports',
+  path: '/admin/reports',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AdminSettingsRoute = AdminSettingsRouteImport.update({
+  id: '/admin/settings',
+  path: '/admin/settings',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AdminSubscriptionsRoute = AdminSubscriptionsRouteImport.update({
+  id: '/admin/subscriptions',
+  path: '/admin/subscriptions',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AdminUsersRoute = AdminUsersRouteImport.update({
+  id: '/admin/users',
+  path: '/admin/users',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AgentAddListingRoute = AgentAddListingRouteImport.update({
+  id: '/agent/add-listing',
+  path: '/agent/add-listing',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AgentAnalyticsRoute = AgentAnalyticsRouteImport.update({
+  id: '/agent/analytics',
+  path: '/agent/analytics',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AgentAppointmentsRoute = AgentAppointmentsRouteImport.update({
+  id: '/agent/appointments',
+  path: '/agent/appointments',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AgentClientsRoute = AgentClientsRouteImport.update({
+  id: '/agent/clients',
+  path: '/agent/clients',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AgentDashboardRoute = AgentDashboardRouteImport.update({
+  id: '/agent/dashboard',
+  path: '/agent/dashboard',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AgentLeadsRoute = AgentLeadsRouteImport.update({
+  id: '/agent/leads',
+  path: '/agent/leads',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AgentListingsRoute = AgentListingsRouteImport.update({
+  id: '/agent/listings',
+  path: '/agent/listings',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AgentProfileRoute = AgentProfileRouteImport.update({
+  id: '/agent/profile',
+  path: '/agent/profile',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CustomerAppointmentsRoute = CustomerAppointmentsRouteImport.update({
+  id: '/customer/appointments',
+  path: '/customer/appointments',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CustomerDashboardRoute = CustomerDashboardRouteImport.update({
+  id: '/customer/dashboard',
+  path: '/customer/dashboard',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CustomerEnquiriesRoute = CustomerEnquiriesRouteImport.update({
+  id: '/customer/enquiries',
+  path: '/customer/enquiries',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CustomerNotificationsRoute = CustomerNotificationsRouteImport.update({
+  id: '/customer/notifications',
+  path: '/customer/notifications',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CustomerProfileRoute = CustomerProfileRouteImport.update({
+  id: '/customer/profile',
+  path: '/customer/profile',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CustomerRecentlyViewedRoute = CustomerRecentlyViewedRouteImport.update({
+  id: '/customer/recently-viewed',
+  path: '/customer/recently-viewed',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CustomerSavedRoute = CustomerSavedRouteImport.update({
+  id: '/customer/saved',
+  path: '/customer/saved',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CustomerSearchesRoute = CustomerSearchesRouteImport.update({
+  id: '/customer/searches',
+  path: '/customer/searches',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CustomerSettingsRoute = CustomerSettingsRouteImport.update({
+  id: '/customer/settings',
+  path: '/customer/settings',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const LocationsProvinceRoute = LocationsProvinceRouteImport.update({
+  id: '/$province',
+  path: '/$province',
+  getParentRoute: () => LocationsRoute,
+} as any)
+const OwnerAddPropertyRoute = OwnerAddPropertyRouteImport.update({
+  id: '/owner/add-property',
+  path: '/owner/add-property',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const OwnerAnalyticsRoute = OwnerAnalyticsRouteImport.update({
+  id: '/owner/analytics',
+  path: '/owner/analytics',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const OwnerAppointmentsRoute = OwnerAppointmentsRouteImport.update({
+  id: '/owner/appointments',
+  path: '/owner/appointments',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const OwnerDashboardRoute = OwnerDashboardRouteImport.update({
+  id: '/owner/dashboard',
+  path: '/owner/dashboard',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const OwnerEnquiriesRoute = OwnerEnquiriesRouteImport.update({
+  id: '/owner/enquiries',
+  path: '/owner/enquiries',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const OwnerProfileRoute = OwnerProfileRouteImport.update({
+  id: '/owner/profile',
+  path: '/owner/profile',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const OwnerPropertiesRoute = OwnerPropertiesRouteImport.update({
+  id: '/owner/properties',
+  path: '/owner/properties',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const OwnerSubscriptionRoute = OwnerSubscriptionRouteImport.update({
+  id: '/owner/subscription',
+  path: '/owner/subscription',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const OwnerVerificationRoute = OwnerVerificationRouteImport.update({
+  id: '/owner/verification',
+  path: '/owner/verification',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PropertyIdRoute = PropertyIdRouteImport.update({
+  id: '/property/$id',
+  path: '/property/$id',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SuperAdminAdministratorsRoute =
+  SuperAdminAdministratorsRouteImport.update({
+    id: '/super-admin/administrators',
+    path: '/super-admin/administrators',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const SuperAdminAuditLogsRoute = SuperAdminAuditLogsRouteImport.update({
+  id: '/super-admin/audit-logs',
+  path: '/super-admin/audit-logs',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SuperAdminDashboardRoute = SuperAdminDashboardRouteImport.update({
+  id: '/super-admin/dashboard',
+  path: '/super-admin/dashboard',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SuperAdminFinancialRoute = SuperAdminFinancialRouteImport.update({
+  id: '/super-admin/financial',
+  path: '/super-admin/financial',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SuperAdminIntegrationsRoute = SuperAdminIntegrationsRouteImport.update({
+  id: '/super-admin/integrations',
+  path: '/super-admin/integrations',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SuperAdminPermissionsRoute = SuperAdminPermissionsRouteImport.update({
+  id: '/super-admin/permissions',
+  path: '/super-admin/permissions',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SuperAdminPlatformRoute = SuperAdminPlatformRouteImport.update({
+  id: '/super-admin/platform',
+  path: '/super-admin/platform',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SuperAdminPropertiesRoute = SuperAdminPropertiesRouteImport.update({
+  id: '/super-admin/properties',
+  path: '/super-admin/properties',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SuperAdminSecurityRoute = SuperAdminSecurityRouteImport.update({
+  id: '/super-admin/security',
+  path: '/super-admin/security',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SuperAdminSubscriptionsRoute = SuperAdminSubscriptionsRouteImport.update({
+  id: '/super-admin/subscriptions',
+  path: '/super-admin/subscriptions',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SuperAdminSystemSettingsRoute =
+  SuperAdminSystemSettingsRouteImport.update({
+    id: '/super-admin/system-settings',
+    path: '/super-admin/system-settings',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const SuperAdminUsersRoute = SuperAdminUsersRouteImport.update({
+  id: '/super-admin/users',
+  path: '/super-admin/users',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/about': typeof AboutRoute
+  '/agencies': typeof AgenciesRoute
+  '/agents': typeof AgentsRoute
+  '/buy': typeof BuyRoute
+  '/contact': typeof ContactRoute
+  '/developments': typeof DevelopmentsRoute
+  '/insights': typeof InsightsRoute
+  '/invest': typeof InvestRoute
+  '/locations': typeof LocationsRouteWithChildren
+  '/login': typeof LoginRoute
+  '/luxury': typeof LuxuryRoute
+  '/map': typeof MapRoute
+  '/register': typeof RegisterRoute
+  '/rent': typeof RentRoute
+  '/admin/agencies': typeof AdminAgenciesRoute
+  '/admin/agents': typeof AdminAgentsRoute
+  '/admin/approvals': typeof AdminApprovalsRoute
+  '/admin/content': typeof AdminContentRoute
+  '/admin/dashboard': typeof AdminDashboardRoute
+  '/admin/developers': typeof AdminDevelopersRoute
+  '/admin/enquiries': typeof AdminEnquiriesRoute
+  '/admin/properties': typeof AdminPropertiesRoute
+  '/admin/reports': typeof AdminReportsRoute
+  '/admin/settings': typeof AdminSettingsRoute
+  '/admin/subscriptions': typeof AdminSubscriptionsRoute
+  '/admin/users': typeof AdminUsersRoute
+  '/agent/add-listing': typeof AgentAddListingRoute
+  '/agent/analytics': typeof AgentAnalyticsRoute
+  '/agent/appointments': typeof AgentAppointmentsRoute
+  '/agent/clients': typeof AgentClientsRoute
+  '/agent/dashboard': typeof AgentDashboardRoute
+  '/agent/leads': typeof AgentLeadsRoute
+  '/agent/listings': typeof AgentListingsRoute
+  '/agent/profile': typeof AgentProfileRoute
+  '/customer/appointments': typeof CustomerAppointmentsRoute
+  '/customer/dashboard': typeof CustomerDashboardRoute
+  '/customer/enquiries': typeof CustomerEnquiriesRoute
+  '/customer/notifications': typeof CustomerNotificationsRoute
+  '/customer/profile': typeof CustomerProfileRoute
+  '/customer/recently-viewed': typeof CustomerRecentlyViewedRoute
+  '/customer/saved': typeof CustomerSavedRoute
+  '/customer/searches': typeof CustomerSearchesRoute
+  '/customer/settings': typeof CustomerSettingsRoute
+  '/locations/$province': typeof LocationsProvinceRoute
+  '/owner/add-property': typeof OwnerAddPropertyRoute
+  '/owner/analytics': typeof OwnerAnalyticsRoute
+  '/owner/appointments': typeof OwnerAppointmentsRoute
+  '/owner/dashboard': typeof OwnerDashboardRoute
+  '/owner/enquiries': typeof OwnerEnquiriesRoute
+  '/owner/profile': typeof OwnerProfileRoute
+  '/owner/properties': typeof OwnerPropertiesRoute
+  '/owner/subscription': typeof OwnerSubscriptionRoute
+  '/owner/verification': typeof OwnerVerificationRoute
+  '/property/$id': typeof PropertyIdRoute
+  '/super-admin/administrators': typeof SuperAdminAdministratorsRoute
+  '/super-admin/audit-logs': typeof SuperAdminAuditLogsRoute
+  '/super-admin/dashboard': typeof SuperAdminDashboardRoute
+  '/super-admin/financial': typeof SuperAdminFinancialRoute
+  '/super-admin/integrations': typeof SuperAdminIntegrationsRoute
+  '/super-admin/permissions': typeof SuperAdminPermissionsRoute
+  '/super-admin/platform': typeof SuperAdminPlatformRoute
+  '/super-admin/properties': typeof SuperAdminPropertiesRoute
+  '/super-admin/security': typeof SuperAdminSecurityRoute
+  '/super-admin/subscriptions': typeof SuperAdminSubscriptionsRoute
+  '/super-admin/system-settings': typeof SuperAdminSystemSettingsRoute
+  '/super-admin/users': typeof SuperAdminUsersRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/about': typeof AboutRoute
+  '/agencies': typeof AgenciesRoute
+  '/agents': typeof AgentsRoute
+  '/buy': typeof BuyRoute
+  '/contact': typeof ContactRoute
+  '/developments': typeof DevelopmentsRoute
+  '/insights': typeof InsightsRoute
+  '/invest': typeof InvestRoute
+  '/locations': typeof LocationsRouteWithChildren
+  '/login': typeof LoginRoute
+  '/luxury': typeof LuxuryRoute
+  '/map': typeof MapRoute
+  '/register': typeof RegisterRoute
+  '/rent': typeof RentRoute
+  '/admin/agencies': typeof AdminAgenciesRoute
+  '/admin/agents': typeof AdminAgentsRoute
+  '/admin/approvals': typeof AdminApprovalsRoute
+  '/admin/content': typeof AdminContentRoute
+  '/admin/dashboard': typeof AdminDashboardRoute
+  '/admin/developers': typeof AdminDevelopersRoute
+  '/admin/enquiries': typeof AdminEnquiriesRoute
+  '/admin/properties': typeof AdminPropertiesRoute
+  '/admin/reports': typeof AdminReportsRoute
+  '/admin/settings': typeof AdminSettingsRoute
+  '/admin/subscriptions': typeof AdminSubscriptionsRoute
+  '/admin/users': typeof AdminUsersRoute
+  '/agent/add-listing': typeof AgentAddListingRoute
+  '/agent/analytics': typeof AgentAnalyticsRoute
+  '/agent/appointments': typeof AgentAppointmentsRoute
+  '/agent/clients': typeof AgentClientsRoute
+  '/agent/dashboard': typeof AgentDashboardRoute
+  '/agent/leads': typeof AgentLeadsRoute
+  '/agent/listings': typeof AgentListingsRoute
+  '/agent/profile': typeof AgentProfileRoute
+  '/customer/appointments': typeof CustomerAppointmentsRoute
+  '/customer/dashboard': typeof CustomerDashboardRoute
+  '/customer/enquiries': typeof CustomerEnquiriesRoute
+  '/customer/notifications': typeof CustomerNotificationsRoute
+  '/customer/profile': typeof CustomerProfileRoute
+  '/customer/recently-viewed': typeof CustomerRecentlyViewedRoute
+  '/customer/saved': typeof CustomerSavedRoute
+  '/customer/searches': typeof CustomerSearchesRoute
+  '/customer/settings': typeof CustomerSettingsRoute
+  '/locations/$province': typeof LocationsProvinceRoute
+  '/owner/add-property': typeof OwnerAddPropertyRoute
+  '/owner/analytics': typeof OwnerAnalyticsRoute
+  '/owner/appointments': typeof OwnerAppointmentsRoute
+  '/owner/dashboard': typeof OwnerDashboardRoute
+  '/owner/enquiries': typeof OwnerEnquiriesRoute
+  '/owner/profile': typeof OwnerProfileRoute
+  '/owner/properties': typeof OwnerPropertiesRoute
+  '/owner/subscription': typeof OwnerSubscriptionRoute
+  '/owner/verification': typeof OwnerVerificationRoute
+  '/property/$id': typeof PropertyIdRoute
+  '/super-admin/administrators': typeof SuperAdminAdministratorsRoute
+  '/super-admin/audit-logs': typeof SuperAdminAuditLogsRoute
+  '/super-admin/dashboard': typeof SuperAdminDashboardRoute
+  '/super-admin/financial': typeof SuperAdminFinancialRoute
+  '/super-admin/integrations': typeof SuperAdminIntegrationsRoute
+  '/super-admin/permissions': typeof SuperAdminPermissionsRoute
+  '/super-admin/platform': typeof SuperAdminPlatformRoute
+  '/super-admin/properties': typeof SuperAdminPropertiesRoute
+  '/super-admin/security': typeof SuperAdminSecurityRoute
+  '/super-admin/subscriptions': typeof SuperAdminSubscriptionsRoute
+  '/super-admin/system-settings': typeof SuperAdminSystemSettingsRoute
+  '/super-admin/users': typeof SuperAdminUsersRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/about': typeof AboutRoute
+  '/agencies': typeof AgenciesRoute
+  '/agents': typeof AgentsRoute
+  '/buy': typeof BuyRoute
+  '/contact': typeof ContactRoute
+  '/developments': typeof DevelopmentsRoute
+  '/insights': typeof InsightsRoute
+  '/invest': typeof InvestRoute
+  '/locations': typeof LocationsRouteWithChildren
+  '/login': typeof LoginRoute
+  '/luxury': typeof LuxuryRoute
+  '/map': typeof MapRoute
+  '/register': typeof RegisterRoute
+  '/rent': typeof RentRoute
+  '/admin/agencies': typeof AdminAgenciesRoute
+  '/admin/agents': typeof AdminAgentsRoute
+  '/admin/approvals': typeof AdminApprovalsRoute
+  '/admin/content': typeof AdminContentRoute
+  '/admin/dashboard': typeof AdminDashboardRoute
+  '/admin/developers': typeof AdminDevelopersRoute
+  '/admin/enquiries': typeof AdminEnquiriesRoute
+  '/admin/properties': typeof AdminPropertiesRoute
+  '/admin/reports': typeof AdminReportsRoute
+  '/admin/settings': typeof AdminSettingsRoute
+  '/admin/subscriptions': typeof AdminSubscriptionsRoute
+  '/admin/users': typeof AdminUsersRoute
+  '/agent/add-listing': typeof AgentAddListingRoute
+  '/agent/analytics': typeof AgentAnalyticsRoute
+  '/agent/appointments': typeof AgentAppointmentsRoute
+  '/agent/clients': typeof AgentClientsRoute
+  '/agent/dashboard': typeof AgentDashboardRoute
+  '/agent/leads': typeof AgentLeadsRoute
+  '/agent/listings': typeof AgentListingsRoute
+  '/agent/profile': typeof AgentProfileRoute
+  '/customer/appointments': typeof CustomerAppointmentsRoute
+  '/customer/dashboard': typeof CustomerDashboardRoute
+  '/customer/enquiries': typeof CustomerEnquiriesRoute
+  '/customer/notifications': typeof CustomerNotificationsRoute
+  '/customer/profile': typeof CustomerProfileRoute
+  '/customer/recently-viewed': typeof CustomerRecentlyViewedRoute
+  '/customer/saved': typeof CustomerSavedRoute
+  '/customer/searches': typeof CustomerSearchesRoute
+  '/customer/settings': typeof CustomerSettingsRoute
+  '/locations/$province': typeof LocationsProvinceRoute
+  '/owner/add-property': typeof OwnerAddPropertyRoute
+  '/owner/analytics': typeof OwnerAnalyticsRoute
+  '/owner/appointments': typeof OwnerAppointmentsRoute
+  '/owner/dashboard': typeof OwnerDashboardRoute
+  '/owner/enquiries': typeof OwnerEnquiriesRoute
+  '/owner/profile': typeof OwnerProfileRoute
+  '/owner/properties': typeof OwnerPropertiesRoute
+  '/owner/subscription': typeof OwnerSubscriptionRoute
+  '/owner/verification': typeof OwnerVerificationRoute
+  '/property/$id': typeof PropertyIdRoute
+  '/super-admin/administrators': typeof SuperAdminAdministratorsRoute
+  '/super-admin/audit-logs': typeof SuperAdminAuditLogsRoute
+  '/super-admin/dashboard': typeof SuperAdminDashboardRoute
+  '/super-admin/financial': typeof SuperAdminFinancialRoute
+  '/super-admin/integrations': typeof SuperAdminIntegrationsRoute
+  '/super-admin/permissions': typeof SuperAdminPermissionsRoute
+  '/super-admin/platform': typeof SuperAdminPlatformRoute
+  '/super-admin/properties': typeof SuperAdminPropertiesRoute
+  '/super-admin/security': typeof SuperAdminSecurityRoute
+  '/super-admin/subscriptions': typeof SuperAdminSubscriptionsRoute
+  '/super-admin/system-settings': typeof SuperAdminSystemSettingsRoute
+  '/super-admin/users': typeof SuperAdminUsersRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/'
+  fullPaths:
+    | '/'
+    | '/about'
+    | '/agencies'
+    | '/agents'
+    | '/buy'
+    | '/contact'
+    | '/developments'
+    | '/insights'
+    | '/invest'
+    | '/locations'
+    | '/login'
+    | '/luxury'
+    | '/map'
+    | '/register'
+    | '/rent'
+    | '/admin/agencies'
+    | '/admin/agents'
+    | '/admin/approvals'
+    | '/admin/content'
+    | '/admin/dashboard'
+    | '/admin/developers'
+    | '/admin/enquiries'
+    | '/admin/properties'
+    | '/admin/reports'
+    | '/admin/settings'
+    | '/admin/subscriptions'
+    | '/admin/users'
+    | '/agent/add-listing'
+    | '/agent/analytics'
+    | '/agent/appointments'
+    | '/agent/clients'
+    | '/agent/dashboard'
+    | '/agent/leads'
+    | '/agent/listings'
+    | '/agent/profile'
+    | '/customer/appointments'
+    | '/customer/dashboard'
+    | '/customer/enquiries'
+    | '/customer/notifications'
+    | '/customer/profile'
+    | '/customer/recently-viewed'
+    | '/customer/saved'
+    | '/customer/searches'
+    | '/customer/settings'
+    | '/locations/$province'
+    | '/owner/add-property'
+    | '/owner/analytics'
+    | '/owner/appointments'
+    | '/owner/dashboard'
+    | '/owner/enquiries'
+    | '/owner/profile'
+    | '/owner/properties'
+    | '/owner/subscription'
+    | '/owner/verification'
+    | '/property/$id'
+    | '/super-admin/administrators'
+    | '/super-admin/audit-logs'
+    | '/super-admin/dashboard'
+    | '/super-admin/financial'
+    | '/super-admin/integrations'
+    | '/super-admin/permissions'
+    | '/super-admin/platform'
+    | '/super-admin/properties'
+    | '/super-admin/security'
+    | '/super-admin/subscriptions'
+    | '/super-admin/system-settings'
+    | '/super-admin/users'
   fileRoutesByTo: FileRoutesByTo
-  to: '/'
-  id: '__root__' | '/'
+  to:
+    | '/'
+    | '/about'
+    | '/agencies'
+    | '/agents'
+    | '/buy'
+    | '/contact'
+    | '/developments'
+    | '/insights'
+    | '/invest'
+    | '/locations'
+    | '/login'
+    | '/luxury'
+    | '/map'
+    | '/register'
+    | '/rent'
+    | '/admin/agencies'
+    | '/admin/agents'
+    | '/admin/approvals'
+    | '/admin/content'
+    | '/admin/dashboard'
+    | '/admin/developers'
+    | '/admin/enquiries'
+    | '/admin/properties'
+    | '/admin/reports'
+    | '/admin/settings'
+    | '/admin/subscriptions'
+    | '/admin/users'
+    | '/agent/add-listing'
+    | '/agent/analytics'
+    | '/agent/appointments'
+    | '/agent/clients'
+    | '/agent/dashboard'
+    | '/agent/leads'
+    | '/agent/listings'
+    | '/agent/profile'
+    | '/customer/appointments'
+    | '/customer/dashboard'
+    | '/customer/enquiries'
+    | '/customer/notifications'
+    | '/customer/profile'
+    | '/customer/recently-viewed'
+    | '/customer/saved'
+    | '/customer/searches'
+    | '/customer/settings'
+    | '/locations/$province'
+    | '/owner/add-property'
+    | '/owner/analytics'
+    | '/owner/appointments'
+    | '/owner/dashboard'
+    | '/owner/enquiries'
+    | '/owner/profile'
+    | '/owner/properties'
+    | '/owner/subscription'
+    | '/owner/verification'
+    | '/property/$id'
+    | '/super-admin/administrators'
+    | '/super-admin/audit-logs'
+    | '/super-admin/dashboard'
+    | '/super-admin/financial'
+    | '/super-admin/integrations'
+    | '/super-admin/permissions'
+    | '/super-admin/platform'
+    | '/super-admin/properties'
+    | '/super-admin/security'
+    | '/super-admin/subscriptions'
+    | '/super-admin/system-settings'
+    | '/super-admin/users'
+  id:
+    | '__root__'
+    | '/'
+    | '/about'
+    | '/agencies'
+    | '/agents'
+    | '/buy'
+    | '/contact'
+    | '/developments'
+    | '/insights'
+    | '/invest'
+    | '/locations'
+    | '/login'
+    | '/luxury'
+    | '/map'
+    | '/register'
+    | '/rent'
+    | '/admin/agencies'
+    | '/admin/agents'
+    | '/admin/approvals'
+    | '/admin/content'
+    | '/admin/dashboard'
+    | '/admin/developers'
+    | '/admin/enquiries'
+    | '/admin/properties'
+    | '/admin/reports'
+    | '/admin/settings'
+    | '/admin/subscriptions'
+    | '/admin/users'
+    | '/agent/add-listing'
+    | '/agent/analytics'
+    | '/agent/appointments'
+    | '/agent/clients'
+    | '/agent/dashboard'
+    | '/agent/leads'
+    | '/agent/listings'
+    | '/agent/profile'
+    | '/customer/appointments'
+    | '/customer/dashboard'
+    | '/customer/enquiries'
+    | '/customer/notifications'
+    | '/customer/profile'
+    | '/customer/recently-viewed'
+    | '/customer/saved'
+    | '/customer/searches'
+    | '/customer/settings'
+    | '/locations/$province'
+    | '/owner/add-property'
+    | '/owner/analytics'
+    | '/owner/appointments'
+    | '/owner/dashboard'
+    | '/owner/enquiries'
+    | '/owner/profile'
+    | '/owner/properties'
+    | '/owner/subscription'
+    | '/owner/verification'
+    | '/property/$id'
+    | '/super-admin/administrators'
+    | '/super-admin/audit-logs'
+    | '/super-admin/dashboard'
+    | '/super-admin/financial'
+    | '/super-admin/integrations'
+    | '/super-admin/permissions'
+    | '/super-admin/platform'
+    | '/super-admin/properties'
+    | '/super-admin/security'
+    | '/super-admin/subscriptions'
+    | '/super-admin/system-settings'
+    | '/super-admin/users'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  AboutRoute: typeof AboutRoute
+  AgenciesRoute: typeof AgenciesRoute
+  AgentsRoute: typeof AgentsRoute
+  BuyRoute: typeof BuyRoute
+  ContactRoute: typeof ContactRoute
+  DevelopmentsRoute: typeof DevelopmentsRoute
+  InsightsRoute: typeof InsightsRoute
+  InvestRoute: typeof InvestRoute
+  LocationsRoute: typeof LocationsRouteWithChildren
+  LoginRoute: typeof LoginRoute
+  LuxuryRoute: typeof LuxuryRoute
+  MapRoute: typeof MapRoute
+  RegisterRoute: typeof RegisterRoute
+  RentRoute: typeof RentRoute
+  AdminAgenciesRoute: typeof AdminAgenciesRoute
+  AdminAgentsRoute: typeof AdminAgentsRoute
+  AdminApprovalsRoute: typeof AdminApprovalsRoute
+  AdminContentRoute: typeof AdminContentRoute
+  AdminDashboardRoute: typeof AdminDashboardRoute
+  AdminDevelopersRoute: typeof AdminDevelopersRoute
+  AdminEnquiriesRoute: typeof AdminEnquiriesRoute
+  AdminPropertiesRoute: typeof AdminPropertiesRoute
+  AdminReportsRoute: typeof AdminReportsRoute
+  AdminSettingsRoute: typeof AdminSettingsRoute
+  AdminSubscriptionsRoute: typeof AdminSubscriptionsRoute
+  AdminUsersRoute: typeof AdminUsersRoute
+  AgentAddListingRoute: typeof AgentAddListingRoute
+  AgentAnalyticsRoute: typeof AgentAnalyticsRoute
+  AgentAppointmentsRoute: typeof AgentAppointmentsRoute
+  AgentClientsRoute: typeof AgentClientsRoute
+  AgentDashboardRoute: typeof AgentDashboardRoute
+  AgentLeadsRoute: typeof AgentLeadsRoute
+  AgentListingsRoute: typeof AgentListingsRoute
+  AgentProfileRoute: typeof AgentProfileRoute
+  CustomerAppointmentsRoute: typeof CustomerAppointmentsRoute
+  CustomerDashboardRoute: typeof CustomerDashboardRoute
+  CustomerEnquiriesRoute: typeof CustomerEnquiriesRoute
+  CustomerNotificationsRoute: typeof CustomerNotificationsRoute
+  CustomerProfileRoute: typeof CustomerProfileRoute
+  CustomerRecentlyViewedRoute: typeof CustomerRecentlyViewedRoute
+  CustomerSavedRoute: typeof CustomerSavedRoute
+  CustomerSearchesRoute: typeof CustomerSearchesRoute
+  CustomerSettingsRoute: typeof CustomerSettingsRoute
+  OwnerAddPropertyRoute: typeof OwnerAddPropertyRoute
+  OwnerAnalyticsRoute: typeof OwnerAnalyticsRoute
+  OwnerAppointmentsRoute: typeof OwnerAppointmentsRoute
+  OwnerDashboardRoute: typeof OwnerDashboardRoute
+  OwnerEnquiriesRoute: typeof OwnerEnquiriesRoute
+  OwnerProfileRoute: typeof OwnerProfileRoute
+  OwnerPropertiesRoute: typeof OwnerPropertiesRoute
+  OwnerSubscriptionRoute: typeof OwnerSubscriptionRoute
+  OwnerVerificationRoute: typeof OwnerVerificationRoute
+  PropertyIdRoute: typeof PropertyIdRoute
+  SuperAdminAdministratorsRoute: typeof SuperAdminAdministratorsRoute
+  SuperAdminAuditLogsRoute: typeof SuperAdminAuditLogsRoute
+  SuperAdminDashboardRoute: typeof SuperAdminDashboardRoute
+  SuperAdminFinancialRoute: typeof SuperAdminFinancialRoute
+  SuperAdminIntegrationsRoute: typeof SuperAdminIntegrationsRoute
+  SuperAdminPermissionsRoute: typeof SuperAdminPermissionsRoute
+  SuperAdminPlatformRoute: typeof SuperAdminPlatformRoute
+  SuperAdminPropertiesRoute: typeof SuperAdminPropertiesRoute
+  SuperAdminSecurityRoute: typeof SuperAdminSecurityRoute
+  SuperAdminSubscriptionsRoute: typeof SuperAdminSubscriptionsRoute
+  SuperAdminSystemSettingsRoute: typeof SuperAdminSystemSettingsRoute
+  SuperAdminUsersRoute: typeof SuperAdminUsersRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -48,11 +911,550 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/about': {
+      id: '/about'
+      path: '/about'
+      fullPath: '/about'
+      preLoaderRoute: typeof AboutRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/agencies': {
+      id: '/agencies'
+      path: '/agencies'
+      fullPath: '/agencies'
+      preLoaderRoute: typeof AgenciesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/agents': {
+      id: '/agents'
+      path: '/agents'
+      fullPath: '/agents'
+      preLoaderRoute: typeof AgentsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/buy': {
+      id: '/buy'
+      path: '/buy'
+      fullPath: '/buy'
+      preLoaderRoute: typeof BuyRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/contact': {
+      id: '/contact'
+      path: '/contact'
+      fullPath: '/contact'
+      preLoaderRoute: typeof ContactRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/developments': {
+      id: '/developments'
+      path: '/developments'
+      fullPath: '/developments'
+      preLoaderRoute: typeof DevelopmentsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/insights': {
+      id: '/insights'
+      path: '/insights'
+      fullPath: '/insights'
+      preLoaderRoute: typeof InsightsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/invest': {
+      id: '/invest'
+      path: '/invest'
+      fullPath: '/invest'
+      preLoaderRoute: typeof InvestRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/locations': {
+      id: '/locations'
+      path: '/locations'
+      fullPath: '/locations'
+      preLoaderRoute: typeof LocationsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/login': {
+      id: '/login'
+      path: '/login'
+      fullPath: '/login'
+      preLoaderRoute: typeof LoginRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/luxury': {
+      id: '/luxury'
+      path: '/luxury'
+      fullPath: '/luxury'
+      preLoaderRoute: typeof LuxuryRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/map': {
+      id: '/map'
+      path: '/map'
+      fullPath: '/map'
+      preLoaderRoute: typeof MapRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/register': {
+      id: '/register'
+      path: '/register'
+      fullPath: '/register'
+      preLoaderRoute: typeof RegisterRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/rent': {
+      id: '/rent'
+      path: '/rent'
+      fullPath: '/rent'
+      preLoaderRoute: typeof RentRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/admin/agencies': {
+      id: '/admin/agencies'
+      path: '/admin/agencies'
+      fullPath: '/admin/agencies'
+      preLoaderRoute: typeof AdminAgenciesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/admin/agents': {
+      id: '/admin/agents'
+      path: '/admin/agents'
+      fullPath: '/admin/agents'
+      preLoaderRoute: typeof AdminAgentsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/admin/approvals': {
+      id: '/admin/approvals'
+      path: '/admin/approvals'
+      fullPath: '/admin/approvals'
+      preLoaderRoute: typeof AdminApprovalsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/admin/content': {
+      id: '/admin/content'
+      path: '/admin/content'
+      fullPath: '/admin/content'
+      preLoaderRoute: typeof AdminContentRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/admin/dashboard': {
+      id: '/admin/dashboard'
+      path: '/admin/dashboard'
+      fullPath: '/admin/dashboard'
+      preLoaderRoute: typeof AdminDashboardRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/admin/developers': {
+      id: '/admin/developers'
+      path: '/admin/developers'
+      fullPath: '/admin/developers'
+      preLoaderRoute: typeof AdminDevelopersRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/admin/enquiries': {
+      id: '/admin/enquiries'
+      path: '/admin/enquiries'
+      fullPath: '/admin/enquiries'
+      preLoaderRoute: typeof AdminEnquiriesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/admin/properties': {
+      id: '/admin/properties'
+      path: '/admin/properties'
+      fullPath: '/admin/properties'
+      preLoaderRoute: typeof AdminPropertiesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/admin/reports': {
+      id: '/admin/reports'
+      path: '/admin/reports'
+      fullPath: '/admin/reports'
+      preLoaderRoute: typeof AdminReportsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/admin/settings': {
+      id: '/admin/settings'
+      path: '/admin/settings'
+      fullPath: '/admin/settings'
+      preLoaderRoute: typeof AdminSettingsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/admin/subscriptions': {
+      id: '/admin/subscriptions'
+      path: '/admin/subscriptions'
+      fullPath: '/admin/subscriptions'
+      preLoaderRoute: typeof AdminSubscriptionsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/admin/users': {
+      id: '/admin/users'
+      path: '/admin/users'
+      fullPath: '/admin/users'
+      preLoaderRoute: typeof AdminUsersRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/agent/add-listing': {
+      id: '/agent/add-listing'
+      path: '/agent/add-listing'
+      fullPath: '/agent/add-listing'
+      preLoaderRoute: typeof AgentAddListingRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/agent/analytics': {
+      id: '/agent/analytics'
+      path: '/agent/analytics'
+      fullPath: '/agent/analytics'
+      preLoaderRoute: typeof AgentAnalyticsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/agent/appointments': {
+      id: '/agent/appointments'
+      path: '/agent/appointments'
+      fullPath: '/agent/appointments'
+      preLoaderRoute: typeof AgentAppointmentsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/agent/clients': {
+      id: '/agent/clients'
+      path: '/agent/clients'
+      fullPath: '/agent/clients'
+      preLoaderRoute: typeof AgentClientsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/agent/dashboard': {
+      id: '/agent/dashboard'
+      path: '/agent/dashboard'
+      fullPath: '/agent/dashboard'
+      preLoaderRoute: typeof AgentDashboardRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/agent/leads': {
+      id: '/agent/leads'
+      path: '/agent/leads'
+      fullPath: '/agent/leads'
+      preLoaderRoute: typeof AgentLeadsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/agent/listings': {
+      id: '/agent/listings'
+      path: '/agent/listings'
+      fullPath: '/agent/listings'
+      preLoaderRoute: typeof AgentListingsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/agent/profile': {
+      id: '/agent/profile'
+      path: '/agent/profile'
+      fullPath: '/agent/profile'
+      preLoaderRoute: typeof AgentProfileRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/customer/appointments': {
+      id: '/customer/appointments'
+      path: '/customer/appointments'
+      fullPath: '/customer/appointments'
+      preLoaderRoute: typeof CustomerAppointmentsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/customer/dashboard': {
+      id: '/customer/dashboard'
+      path: '/customer/dashboard'
+      fullPath: '/customer/dashboard'
+      preLoaderRoute: typeof CustomerDashboardRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/customer/enquiries': {
+      id: '/customer/enquiries'
+      path: '/customer/enquiries'
+      fullPath: '/customer/enquiries'
+      preLoaderRoute: typeof CustomerEnquiriesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/customer/notifications': {
+      id: '/customer/notifications'
+      path: '/customer/notifications'
+      fullPath: '/customer/notifications'
+      preLoaderRoute: typeof CustomerNotificationsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/customer/profile': {
+      id: '/customer/profile'
+      path: '/customer/profile'
+      fullPath: '/customer/profile'
+      preLoaderRoute: typeof CustomerProfileRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/customer/recently-viewed': {
+      id: '/customer/recently-viewed'
+      path: '/customer/recently-viewed'
+      fullPath: '/customer/recently-viewed'
+      preLoaderRoute: typeof CustomerRecentlyViewedRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/customer/saved': {
+      id: '/customer/saved'
+      path: '/customer/saved'
+      fullPath: '/customer/saved'
+      preLoaderRoute: typeof CustomerSavedRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/customer/searches': {
+      id: '/customer/searches'
+      path: '/customer/searches'
+      fullPath: '/customer/searches'
+      preLoaderRoute: typeof CustomerSearchesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/customer/settings': {
+      id: '/customer/settings'
+      path: '/customer/settings'
+      fullPath: '/customer/settings'
+      preLoaderRoute: typeof CustomerSettingsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/locations/$province': {
+      id: '/locations/$province'
+      path: '/$province'
+      fullPath: '/locations/$province'
+      preLoaderRoute: typeof LocationsProvinceRouteImport
+      parentRoute: typeof LocationsRoute
+    }
+    '/owner/add-property': {
+      id: '/owner/add-property'
+      path: '/owner/add-property'
+      fullPath: '/owner/add-property'
+      preLoaderRoute: typeof OwnerAddPropertyRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/owner/analytics': {
+      id: '/owner/analytics'
+      path: '/owner/analytics'
+      fullPath: '/owner/analytics'
+      preLoaderRoute: typeof OwnerAnalyticsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/owner/appointments': {
+      id: '/owner/appointments'
+      path: '/owner/appointments'
+      fullPath: '/owner/appointments'
+      preLoaderRoute: typeof OwnerAppointmentsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/owner/dashboard': {
+      id: '/owner/dashboard'
+      path: '/owner/dashboard'
+      fullPath: '/owner/dashboard'
+      preLoaderRoute: typeof OwnerDashboardRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/owner/enquiries': {
+      id: '/owner/enquiries'
+      path: '/owner/enquiries'
+      fullPath: '/owner/enquiries'
+      preLoaderRoute: typeof OwnerEnquiriesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/owner/profile': {
+      id: '/owner/profile'
+      path: '/owner/profile'
+      fullPath: '/owner/profile'
+      preLoaderRoute: typeof OwnerProfileRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/owner/properties': {
+      id: '/owner/properties'
+      path: '/owner/properties'
+      fullPath: '/owner/properties'
+      preLoaderRoute: typeof OwnerPropertiesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/owner/subscription': {
+      id: '/owner/subscription'
+      path: '/owner/subscription'
+      fullPath: '/owner/subscription'
+      preLoaderRoute: typeof OwnerSubscriptionRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/owner/verification': {
+      id: '/owner/verification'
+      path: '/owner/verification'
+      fullPath: '/owner/verification'
+      preLoaderRoute: typeof OwnerVerificationRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/property/$id': {
+      id: '/property/$id'
+      path: '/property/$id'
+      fullPath: '/property/$id'
+      preLoaderRoute: typeof PropertyIdRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/super-admin/administrators': {
+      id: '/super-admin/administrators'
+      path: '/super-admin/administrators'
+      fullPath: '/super-admin/administrators'
+      preLoaderRoute: typeof SuperAdminAdministratorsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/super-admin/audit-logs': {
+      id: '/super-admin/audit-logs'
+      path: '/super-admin/audit-logs'
+      fullPath: '/super-admin/audit-logs'
+      preLoaderRoute: typeof SuperAdminAuditLogsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/super-admin/dashboard': {
+      id: '/super-admin/dashboard'
+      path: '/super-admin/dashboard'
+      fullPath: '/super-admin/dashboard'
+      preLoaderRoute: typeof SuperAdminDashboardRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/super-admin/financial': {
+      id: '/super-admin/financial'
+      path: '/super-admin/financial'
+      fullPath: '/super-admin/financial'
+      preLoaderRoute: typeof SuperAdminFinancialRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/super-admin/integrations': {
+      id: '/super-admin/integrations'
+      path: '/super-admin/integrations'
+      fullPath: '/super-admin/integrations'
+      preLoaderRoute: typeof SuperAdminIntegrationsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/super-admin/permissions': {
+      id: '/super-admin/permissions'
+      path: '/super-admin/permissions'
+      fullPath: '/super-admin/permissions'
+      preLoaderRoute: typeof SuperAdminPermissionsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/super-admin/platform': {
+      id: '/super-admin/platform'
+      path: '/super-admin/platform'
+      fullPath: '/super-admin/platform'
+      preLoaderRoute: typeof SuperAdminPlatformRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/super-admin/properties': {
+      id: '/super-admin/properties'
+      path: '/super-admin/properties'
+      fullPath: '/super-admin/properties'
+      preLoaderRoute: typeof SuperAdminPropertiesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/super-admin/security': {
+      id: '/super-admin/security'
+      path: '/super-admin/security'
+      fullPath: '/super-admin/security'
+      preLoaderRoute: typeof SuperAdminSecurityRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/super-admin/subscriptions': {
+      id: '/super-admin/subscriptions'
+      path: '/super-admin/subscriptions'
+      fullPath: '/super-admin/subscriptions'
+      preLoaderRoute: typeof SuperAdminSubscriptionsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/super-admin/system-settings': {
+      id: '/super-admin/system-settings'
+      path: '/super-admin/system-settings'
+      fullPath: '/super-admin/system-settings'
+      preLoaderRoute: typeof SuperAdminSystemSettingsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/super-admin/users': {
+      id: '/super-admin/users'
+      path: '/super-admin/users'
+      fullPath: '/super-admin/users'
+      preLoaderRoute: typeof SuperAdminUsersRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
+interface LocationsRouteChildren {
+  LocationsProvinceRoute: typeof LocationsProvinceRoute
+}
+
+const LocationsRouteChildren: LocationsRouteChildren = {
+  LocationsProvinceRoute: LocationsProvinceRoute,
+}
+
+const LocationsRouteWithChildren = LocationsRoute._addFileChildren(
+  LocationsRouteChildren,
+)
+
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  AboutRoute: AboutRoute,
+  AgenciesRoute: AgenciesRoute,
+  AgentsRoute: AgentsRoute,
+  BuyRoute: BuyRoute,
+  ContactRoute: ContactRoute,
+  DevelopmentsRoute: DevelopmentsRoute,
+  InsightsRoute: InsightsRoute,
+  InvestRoute: InvestRoute,
+  LocationsRoute: LocationsRouteWithChildren,
+  LoginRoute: LoginRoute,
+  LuxuryRoute: LuxuryRoute,
+  MapRoute: MapRoute,
+  RegisterRoute: RegisterRoute,
+  RentRoute: RentRoute,
+  AdminAgenciesRoute: AdminAgenciesRoute,
+  AdminAgentsRoute: AdminAgentsRoute,
+  AdminApprovalsRoute: AdminApprovalsRoute,
+  AdminContentRoute: AdminContentRoute,
+  AdminDashboardRoute: AdminDashboardRoute,
+  AdminDevelopersRoute: AdminDevelopersRoute,
+  AdminEnquiriesRoute: AdminEnquiriesRoute,
+  AdminPropertiesRoute: AdminPropertiesRoute,
+  AdminReportsRoute: AdminReportsRoute,
+  AdminSettingsRoute: AdminSettingsRoute,
+  AdminSubscriptionsRoute: AdminSubscriptionsRoute,
+  AdminUsersRoute: AdminUsersRoute,
+  AgentAddListingRoute: AgentAddListingRoute,
+  AgentAnalyticsRoute: AgentAnalyticsRoute,
+  AgentAppointmentsRoute: AgentAppointmentsRoute,
+  AgentClientsRoute: AgentClientsRoute,
+  AgentDashboardRoute: AgentDashboardRoute,
+  AgentLeadsRoute: AgentLeadsRoute,
+  AgentListingsRoute: AgentListingsRoute,
+  AgentProfileRoute: AgentProfileRoute,
+  CustomerAppointmentsRoute: CustomerAppointmentsRoute,
+  CustomerDashboardRoute: CustomerDashboardRoute,
+  CustomerEnquiriesRoute: CustomerEnquiriesRoute,
+  CustomerNotificationsRoute: CustomerNotificationsRoute,
+  CustomerProfileRoute: CustomerProfileRoute,
+  CustomerRecentlyViewedRoute: CustomerRecentlyViewedRoute,
+  CustomerSavedRoute: CustomerSavedRoute,
+  CustomerSearchesRoute: CustomerSearchesRoute,
+  CustomerSettingsRoute: CustomerSettingsRoute,
+  OwnerAddPropertyRoute: OwnerAddPropertyRoute,
+  OwnerAnalyticsRoute: OwnerAnalyticsRoute,
+  OwnerAppointmentsRoute: OwnerAppointmentsRoute,
+  OwnerDashboardRoute: OwnerDashboardRoute,
+  OwnerEnquiriesRoute: OwnerEnquiriesRoute,
+  OwnerProfileRoute: OwnerProfileRoute,
+  OwnerPropertiesRoute: OwnerPropertiesRoute,
+  OwnerSubscriptionRoute: OwnerSubscriptionRoute,
+  OwnerVerificationRoute: OwnerVerificationRoute,
+  PropertyIdRoute: PropertyIdRoute,
+  SuperAdminAdministratorsRoute: SuperAdminAdministratorsRoute,
+  SuperAdminAuditLogsRoute: SuperAdminAuditLogsRoute,
+  SuperAdminDashboardRoute: SuperAdminDashboardRoute,
+  SuperAdminFinancialRoute: SuperAdminFinancialRoute,
+  SuperAdminIntegrationsRoute: SuperAdminIntegrationsRoute,
+  SuperAdminPermissionsRoute: SuperAdminPermissionsRoute,
+  SuperAdminPlatformRoute: SuperAdminPlatformRoute,
+  SuperAdminPropertiesRoute: SuperAdminPropertiesRoute,
+  SuperAdminSecurityRoute: SuperAdminSecurityRoute,
+  SuperAdminSubscriptionsRoute: SuperAdminSubscriptionsRoute,
+  SuperAdminSystemSettingsRoute: SuperAdminSystemSettingsRoute,
+  SuperAdminUsersRoute: SuperAdminUsersRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)

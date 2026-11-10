@@ -1,9 +1,11 @@
 import { useState } from "react";
+import { useNavigate } from "@tanstack/react-router";
 import { Search, MapPin } from "lucide-react";
 
 const PROVINCES = ["Bangkok", "Phuket", "Chiang Mai", "Pattaya", "Koh Samui", "Krabi", "Hua Hin", "Chonburi", "Rayong", "Nonthaburi"];
 
 export function PropertySearchBar() {
+  const navigate = useNavigate();
   const [mode, setMode] = useState<"buy" | "rent">("buy");
   const [q, setQ] = useState("");
   const [type, setType] = useState("any");
@@ -24,7 +26,10 @@ export function PropertySearchBar() {
         ))}
       </div>
       <form
-        onSubmit={(e) => e.preventDefault()}
+        onSubmit={(e) => {
+          e.preventDefault();
+          navigate({ to: mode === "buy" ? "/buy" : "/rent", search: { q, category: type } });
+        }}
         className="flex flex-col gap-2 rounded-2xl bg-background p-2 shadow-2xl md:flex-row md:items-center"
       >
         <label className="flex flex-1 items-center gap-3 px-4 py-2">
@@ -47,10 +52,11 @@ export function PropertySearchBar() {
           className="rounded-xl bg-secondary px-4 py-3 text-sm text-foreground focus:outline-none md:w-40"
         >
           <option value="any">Any type</option>
-          <option value="condo">Condominium</option>
-          <option value="villa">Villa</option>
-          <option value="house">House</option>
-          <option value="land">Land</option>
+          <option value="Condominium">Condominium</option>
+          <option value="Villa">Villa</option>
+          <option value="House">House</option>
+          <option value="Penthouse">Penthouse</option>
+          <option value="Land">Land</option>
         </select>
         <button type="submit" className="flex items-center justify-center gap-2 rounded-xl bg-primary px-6 py-3 font-semibold text-primary-foreground transition hover:bg-primary/90">
           <Search className="h-4 w-4" /> Search
