@@ -46,7 +46,7 @@ export function ListingWizard({ role }: { role: "owner" | "agent" }) {
     const images = [...draft.images];
     const target = index + direction;
     if (target < 0 || target >= images.length) return;
-    [images[index], images[target]] = [images[target], images[index]];
+    [images[index], images[target]] = [images[target]!, images[index]!];
     set("images", images);
   }
 

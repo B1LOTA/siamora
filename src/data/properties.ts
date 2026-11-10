@@ -44,7 +44,7 @@ export type Property = {
 const stock = (id: string) => `https://images.unsplash.com/${id}?auto=format&fit=crop&w=1400&q=85`;
 const exteriors = [stock("photo-1600585154340-be6161a56a0c"), stock("photo-1613490493576-7fde63acd811"), stock("photo-1600596542815-ffad4c1539a9"), stock("photo-1512917774080-9991f1c4c750")];
 const interiors = [stock("photo-1600607687939-ce8a6c25118c"), stock("photo-1600566753086-00f18fb6b3ea"), stock("photo-1600210492486-724fe5c67fb0"), stock("photo-1600607687920-4e2a09cf159d"), stock("photo-1600566753190-17f0baa2a6c3")];
-const gallery = (uploaded: string, a: number, b: number, c: number) => [uploaded, exteriors[a % exteriors.length], interiors[b % interiors.length], interiors[c % interiors.length]];
+const gallery = (uploaded: string, a: number, b: number, c: number) => [uploaded, exteriors[a % exteriors.length]!, interiors[b % interiors.length]!, interiors[c % interiors.length]!];
 
 export const agents = [
   { id: "maya", name: "Maya Thompson", role: "Luxury Property Advisor", agency: "SIAMORA Private Client Group", languages: "English, Thai", initials: "MT", phoneLabel: "Demo contact only" },
@@ -85,7 +85,7 @@ export const provinces = [
 ];
 
 export const getProperty = (id: string) => properties.find((property) => property.id === id);
-export const getAgent = (id: string) => agents.find((agent) => agent.id === id) || agents[0];
+export const getAgent = (id: string) => agents.find((agent) => agent.id === id) ?? agents[0]!;
 export const formatTHB = (value: number) => new Intl.NumberFormat("en-TH", { style: "currency", currency: "THB", maximumFractionDigits: 0 }).format(value);
 export const displayPrice = (property: Property) => `${formatTHB(property.price)}${property.listingType === "rent" ? " / month" : ""}`;
 export const shortPrice = (property: Property) => property.price >= 1000000 ? `฿${(property.price / 1000000).toFixed(1)}m` : `฿${Math.round(property.price / 1000)}k`;

@@ -36,6 +36,7 @@ export function PropertySearchBar() {
           <MapPin className="h-5 w-5 shrink-0 text-gold" />
           <input
             list="th-provinces"
+            suppressHydrationWarning
             value={q}
             onChange={(e) => setQ(e.target.value)}
             placeholder="Province, district or neighbourhood in Thailand"

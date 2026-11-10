@@ -30,3 +30,5 @@ use the editor.
 <!-- LOVABLE:END -->
 
 - Homepage hero photos live in src/data/homepage-gallery.ts (CDN asset pointers in src/assets/hero); property galleries must use their own separate collections. Why: keeps slideshow configurable and independent.
+- Public marketplace pages use shared presentation components and TanStack file routes; demo workspaces use isolated browser storage until Lovable Cloud is connected. Why: preserves direct URLs without pretending demo authentication is secure.
+- MapLibre and its worker initialize only in the browser, with province and district GeoJSON served from public/geo. Why: keeps SSR safe and the interactive map independent of API credentials.

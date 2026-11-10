@@ -41,9 +41,11 @@ export function ThailandMap(props: Props) {
     setLoaded(false);
     setError(false);
 
-    import("maplibre-gl").then((maplibre) => {
+    import("maplibre-gl").then(async (maplibre) => {
       if (cancelled || !container.current) return;
       try {
+        const { configureMaplibreWorker } = await import("@/lib/maplibre-worker");
+        configureMaplibreWorker();
         instance = new maplibre.Map({
           container: container.current,
           style: styleMode === "standard" ? standardStyle : satelliteStyle as never,
@@ -71,26 +73,26 @@ export function ThailandMap(props: Props) {
 
             instance.addSource("properties", { type: "geojson", cluster: true, clusterRadius: 52, clusterMaxZoom: 12, data: featureCollection(propsRef.current.items) });
             instance.addLayer({ id: "clusters", type: "circle", source: "properties", filter: ["has", "point_count"], paint: { "circle-color": "#c7a45b", "circle-radius": ["step", ["get", "point_count"], 20, 4, 26, 8, 32], "circle-stroke-width": 2, "circle-stroke-color": "#ffffff" } });
-            instance.addLayer({ id: "cluster-count", type: "symbol", source: "properties", filter: ["has", "point_count"], layout: { "text-field": ["get", "point_count_abbreviated"], "text-font": ["Open Sans Semibold"], "text-size": 12 }, paint: { "text-color": "#163c3c" } });
+            instance.addLayer({ id: "cluster-count", type: "symbol", source: "properties", filter: ["has", "point_count"], layout: { "text-field": ["get", "point_count_abbreviated"], "text-font": ["Open Sans Bold", "Noto Sans Regular"], "text-size": 12 }, paint: { "text-color": "#163c3c" } });
             instance.addLayer({ id: "property-price", type: "circle", source: "properties", filter: ["!", ["has", "point_count"]], paint: { "circle-color": "#194c4b", "circle-radius": 25, "circle-stroke-width": 2, "circle-stroke-color": "#ffffff" } });
-            instance.addLayer({ id: "property-price-label", type: "symbol", source: "properties", filter: ["!", ["has", "point_count"]], layout: { "text-field": ["get", "priceLabel"], "text-font": ["Open Sans Semibold"], "text-size": 10, "text-allow-overlap": true }, paint: { "text-color": "#ffffff" } });
+            instance.addLayer({ id: "property-price-label", type: "symbol", source: "properties", filter: ["!", ["has", "point_count"]], layout: { "text-field": ["get", "priceLabel"], "text-font": ["Open Sans Bold", "Noto Sans Regular"], "text-size": 10, "text-allow-overlap": true }, paint: { "text-color": "#ffffff" } });
 
             instance.on("click", "province-fill", (event) => {
               const feature = event.features?.[0];
-              const name = feature?.properties?.pro_en;
+              const name = feature?.properties?.["pro_en"];
               if (name) propsRef.current.onProvince(String(name));
             });
             instance.on("click", "clusters", async (event) => {
               if (!instance) return;
               const feature = event.features?.[0];
-              const clusterId = feature?.properties?.cluster_id;
+              const clusterId = feature?.properties?.["cluster_id"];
               const source = instance.getSource("properties") as GeoJSONSource;
               const zoom = await source.getClusterExpansionZoom(clusterId);
               const geometry = feature?.geometry;
               if (geometry?.type === "Point") instance.easeTo({ center: geometry.coordinates as [number, number], zoom });
             });
             instance.on("click", "property-price", (event) => {
-              const id = event.features?.[0]?.properties?.id;
+              const id = event.features?.[0]?.properties?.["id"];
               const property = propsRef.current.items.find((item) => item.id === id);
               if (property) propsRef.current.onPreview(property);
             });
@@ -162,7 +164,7 @@ async function addDistricts(instance: MapLibreMap, province: string, propsRef: {
     instance.addLayer({ id: "district-fill", type: "fill", source: "districts", paint: { "fill-color": "#c7a45b", "fill-opacity": 0.08 } }, "property-price");
     instance.addLayer({ id: "district-line", type: "line", source: "districts", paint: { "line-color": styleMode === "satellite" ? "#ffffff" : "#876d36", "line-width": 0.8 } }, "property-price");
     instance.on("click", "district-fill", (event) => {
-      const name = event.features?.[0]?.properties?.amp_en;
+      const name = event.features?.[0]?.properties?.["amp_en"];
       if (name) propsRef.current.onDistrict(String(name));
     });
   }
