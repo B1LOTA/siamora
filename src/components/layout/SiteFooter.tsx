@@ -33,6 +33,9 @@ export function SiteFooter() {
           <p>© 2026 SIAMORA. Presentation environment with fictional sample records.</p>
           <Link to="/about" className="inline-flex items-center gap-1 hover:text-gold">Platform status & production notes <ArrowUpRight className="h-3 w-3" /></Link>
         </div>
+        <div className="px-5 pb-5 text-center text-xs text-primary-foreground/60">
+          <a href="https://thetaworks.in/" target="_blank" rel="noopener noreferrer" className="transition hover:text-gold">Powered by Theta Works</a>
+        </div>
       </div>
     </footer>
   );
