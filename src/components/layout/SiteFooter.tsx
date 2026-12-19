@@ -1,5 +1,5 @@
 import { Link } from "@tanstack/react-router";
-import { ArrowUpRight, Mail, MapPin } from "lucide-react";
+import { ArrowUpRight, Mail, MapPin, MessageCircle, Phone } from "lucide-react";
 
 const groups = [
   { title: "Discover", links: [["Buy", "/buy"], ["Rent", "/rent"], ["Luxury", "/luxury"], ["New developments", "/developments"], ["Explore Thailand", "/locations"]] },
@@ -17,6 +17,8 @@ export function SiteFooter() {
           <div className="mt-6 space-y-2 text-xs text-primary-foreground/60">
             <p className="flex items-center gap-2"><MapPin className="h-4 w-4 text-gold" /> Bangkok, Thailand</p>
             <a href="mailto:marc@kalikaestate.org" className="flex items-center gap-2 hover:text-gold"><Mail className="h-4 w-4 text-gold" /> marc@kalikaestate.org</a>
+            <a href="tel:+66839854191" className="flex items-center gap-2 hover:text-gold"><Phone className="h-4 w-4 text-gold" /> +66- 839854191</a>
+            <a href="https://wa.me/66839854191" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 hover:text-gold"><MessageCircle className="h-4 w-4 text-gold" /> WhatsApp: +66- 839854191</a>
           </div>
         </div>
         <div className="grid grid-cols-2 gap-8 sm:grid-cols-3">
