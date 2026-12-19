@@ -16,7 +16,7 @@ export function SiteFooter() {
           <p className="mt-5 max-w-sm text-sm leading-7 text-primary-foreground/65">Thailand real estate, reimagined. A considered way to discover homes, places and property opportunities across the Kingdom.</p>
           <div className="mt-6 space-y-2 text-xs text-primary-foreground/60">
             <p className="flex items-center gap-2"><MapPin className="h-4 w-4 text-gold" /> Bangkok, Thailand</p>
-            <a href="mailto:hello@siamora.example" className="flex items-center gap-2 hover:text-gold"><Mail className="h-4 w-4 text-gold" /> hello@siamora.example <span className="rounded border border-gold/30 px-1.5 py-0.5 text-[9px] uppercase">Demo address</span></a>
+            <a href="mailto:marc@kalikaestate.org" className="flex items-center gap-2 hover:text-gold"><Mail className="h-4 w-4 text-gold" /> marc@kalikaestate.org</a>
           </div>
         </div>
         <div className="grid grid-cols-2 gap-8 sm:grid-cols-3">
